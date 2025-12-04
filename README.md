@@ -61,7 +61,7 @@ There is **no text** for CSE 230, but we will be basing much of the material on:
 | 4.   | Induction on Evidence   | [lhs](src/Week4) | Ch4 of Nipkow & Klein                    |
 |      |                         |                  |                                          |
 |      | **Proofs for Programs** |                  |                                          |
-| 5.   | Big Step Semantics      | [lhs](src/Week5) | Ch7 of Nipkow & Klein                    |
+| 5.   | IMP; Big Step Semantics | [lhs](src/Week5) | Ch7 of Nipkow & Klein                    |
 | 6.   |                         | [lhs](src/Week6) |                                          |
 | 7.   | Small Step Semantics    | [lhs](src/Week7) | [pdf](static/img/smallstep.pdf)          |
 | 8.   |                         | [lhs](src/Week8) |                                          |
