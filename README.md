@@ -1,6 +1,6 @@
 # CSE 230: Proofs of Programs (for Programs (by Programs))
 
-Course materials for UCSD CSE 230, Winter 2019
+Course materials for UCSD CSE 230, Winter 2025
 
 ## Course Description
 
